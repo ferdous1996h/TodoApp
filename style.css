@@ -1,0 +1,65 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body,html{
+  height: 100%;
+  background: linear-gradient(to right ,rgb(0, 117, 234),rgb(1, 190, 1));
+}
+input{
+  width: 240%;
+  height: 110%;
+  border-radius: 15px;
+  display: inline-block;
+  padding: 2%;
+  border: 0px;
+  font-size: larger;
+}
+.main_top  button{
+  width: 30%;
+  border-radius: 15px;
+  border: 0px;
+  margin-left: 15px;
+}
+.main_top{
+  display: flex;
+  flex-direction: row;
+  width: 30%;
+  height: 8%;
+}
+ul{
+  margin: 20px 15px;
+  width: 10%;
+  font-size: larger;
+}
+li{
+  display: flex;
+  justify-content: space-between;
+}
+li::before{
+  content: '•';
+  margin-bottom: 5px;
+}
+.delete-btn{
+  width: 15%;
+  background: rgb(215, 34, 34);
+  border: 1px;
+  color: aliceblue;
+  margin-bottom: 5px;
+}
+.delete-btn:hover{
+  background: rgba(19, 23, 23, 0.742);
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+li.completed{
+  text-decoration: line-through;
+  color: rgb(217, 8, 8);
+  font-style: italic;
+}
